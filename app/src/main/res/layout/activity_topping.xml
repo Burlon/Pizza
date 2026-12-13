@@ -1,0 +1,211 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Экран 4: выбор начинки и соуса. -->
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/bg_screen">
+
+    <ImageButton
+        android:id="@+id/button_back"
+        android:layout_width="@dimen/back_button_size"
+        android:layout_height="@dimen/back_button_size"
+        android:layout_marginStart="@dimen/space_medium"
+        android:layout_marginTop="@dimen/space_medium"
+        android:background="@drawable/bg_info_button"
+        android:contentDescription="@string/back_button_description"
+        android:padding="@dimen/space_small"
+        android:scaleType="centerInside"
+        android:src="@drawable/ic_back"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <TextView
+        android:id="@+id/text_title"
+        style="@style/TitleTextStyle"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="@dimen/space_small"
+        android:layout_marginEnd="@dimen/screen_margin"
+        android:text="@string/topping_title"
+        app:layout_constraintBottom_toBottomOf="@id/button_back"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toEndOf="@id/button_back"
+        app:layout_constraintTop_toTopOf="@id/button_back" />
+
+    <TextView
+        android:id="@+id/text_subtitle"
+        style="@style/SubtitleTextStyle"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="@dimen/screen_margin"
+        android:layout_marginTop="@dimen/space_small"
+        android:layout_marginEnd="@dimen/screen_margin"
+        android:text="@string/topping_subtitle"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/button_back" />
+
+    <ScrollView
+        android:id="@+id/scroll_content"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:layout_marginTop="@dimen/space_small"
+        android:clipToPadding="false"
+        android:paddingBottom="@dimen/space_small"
+        app:layout_constraintBottom_toTopOf="@id/button_build_order"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/text_subtitle">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:paddingStart="@dimen/screen_margin"
+            android:paddingEnd="@dimen/screen_margin">
+
+            <!-- Два столбца чекбоксов для компактности. -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:baselineAligned="false"
+                android:orientation="horizontal">
+
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:orientation="vertical">
+
+                    <CheckBox
+                        android:id="@+id/check_pepperoni"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:buttonTint="@color/pizza_red"
+                        android:minHeight="48dp"
+                        android:text="@string/topping_pepperoni"
+                        android:textColor="@color/pizza_black"
+                        android:textSize="@dimen/text_body" />
+
+                    <CheckBox
+                        android:id="@+id/check_mushrooms"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:buttonTint="@color/pizza_red"
+                        android:minHeight="48dp"
+                        android:text="@string/topping_mushrooms"
+                        android:textColor="@color/pizza_black"
+                        android:textSize="@dimen/text_body" />
+
+                    <CheckBox
+                        android:id="@+id/check_bacon"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:buttonTint="@color/pizza_red"
+                        android:minHeight="48dp"
+                        android:text="@string/topping_bacon"
+                        android:textColor="@color/pizza_black"
+                        android:textSize="@dimen/text_body" />
+                </LinearLayout>
+
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:orientation="vertical">
+
+                    <CheckBox
+                        android:id="@+id/check_cheese"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:buttonTint="@color/pizza_red"
+                        android:minHeight="48dp"
+                        android:text="@string/topping_cheese"
+                        android:textColor="@color/pizza_black"
+                        android:textSize="@dimen/text_body" />
+
+                    <CheckBox
+                        android:id="@+id/check_olives"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:buttonTint="@color/pizza_red"
+                        android:minHeight="48dp"
+                        android:text="@string/topping_olives"
+                        android:textColor="@color/pizza_black"
+                        android:textSize="@dimen/text_body" />
+
+                    <CheckBox
+                        android:id="@+id/check_onion"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:buttonTint="@color/pizza_red"
+                        android:minHeight="48dp"
+                        android:text="@string/topping_onion"
+                        android:textColor="@color/pizza_black"
+                        android:textSize="@dimen/text_body" />
+                </LinearLayout>
+            </LinearLayout>
+
+            <TextView
+                style="@style/CardTitleTextStyle"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/space_medium"
+                android:text="@string/sauce_section_title" />
+
+            <RadioGroup
+                android:id="@+id/radio_group_sauce"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/space_small"
+                android:orientation="vertical">
+
+                <RadioButton
+                    android:id="@+id/radio_tomato"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:buttonTint="@color/pizza_red"
+                    android:checked="true"
+                    android:minHeight="48dp"
+                    android:text="@string/sauce_tomato"
+                    android:textColor="@color/pizza_black"
+                    android:textSize="@dimen/text_body" />
+
+                <RadioButton
+                    android:id="@+id/radio_cheese"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:buttonTint="@color/pizza_red"
+                    android:minHeight="48dp"
+                    android:text="@string/sauce_cheese"
+                    android:textColor="@color/pizza_black"
+                    android:textSize="@dimen/text_body" />
+
+                <RadioButton
+                    android:id="@+id/radio_barbecue"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:buttonTint="@color/pizza_red"
+                    android:minHeight="48dp"
+                    android:text="@string/sauce_barbecue"
+                    android:textColor="@color/pizza_black"
+                    android:textSize="@dimen/text_body" />
+            </RadioGroup>
+        </LinearLayout>
+    </ScrollView>
+
+    <Button
+        android:id="@+id/button_build_order"
+        style="@style/PrimaryButtonStyle"
+        android:layout_width="0dp"
+        android:layout_height="@dimen/button_height"
+        android:layout_marginStart="@dimen/screen_margin"
+        android:layout_marginEnd="@dimen/screen_margin"
+        android:layout_marginBottom="@dimen/space_medium"
+        android:text="@string/button_build_order"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

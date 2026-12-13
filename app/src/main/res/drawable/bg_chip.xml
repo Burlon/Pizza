@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Плашка «Хит» в карточке готовой пиццы. -->
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
+    android:shape="rectangle">
+    <corners android:radius="@dimen/space_tiny" />
+    <solid android:color="@color/pizza_green_light" />
+    <padding
+        android:bottom="2dp"
+        android:left="@dimen/space_small"
+        android:right="@dimen/space_small"
+        android:top="2dp" />
+</shape>

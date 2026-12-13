@@ -1,0 +1,158 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Общие подписи и названия. -->
+    <string name="app_name">Pizza</string>
+    <string name="splash_version">Версия 1.0</string>
+    <string name="logo_description">Логотип Pizza</string>
+    <string name="info_button_description">Информация об авторе</string>
+    <string name="back_button_description">Назад</string>
+    <string name="check_mark">✓</string>
+    <string name="plus_sign">+</string>
+    <string name="minus_sign">−</string>
+    <string name="arrow_right">→</string>
+    <string name="button_next">Далее</string>
+
+    <!-- Экран выбора размера. -->
+    <string name="main_title">Размер пиццы</string>
+    <string name="main_subtitle">От размера зависят количество порций и итоговая стоимость</string>
+    <string name="size_small_name">Маленькая</string>
+    <string name="size_small_diameter">25 см</string>
+    <string name="size_medium_name">Средняя</string>
+    <string name="size_medium_diameter">30 см</string>
+    <string name="size_large_name">Большая</string>
+    <string name="size_large_diameter">35 см</string>
+    <string name="main_selected_size_format">Выбран размер: %1$s, %2$s</string>
+
+    <!-- Экран выбора теста. -->
+    <string name="dough_title">Выберите тесто</string>
+    <string name="dough_subtitle">Тесто влияет на вкус и толщину основы</string>
+    <string name="dough_traditional_name">Традиционное</string>
+    <string name="dough_traditional_description">Пышная дрожжевая основа</string>
+    <string name="dough_thin_name">Тонкое</string>
+    <string name="dough_thin_description">Хрустящая основа, меньше теста</string>
+    <string name="dough_selected_format">Выбрано тесто: %1$s</string>
+
+    <!-- Экран выбора начинки и соуса. -->
+    <string name="topping_title">Выберите начинку</string>
+    <string name="topping_subtitle">Можно выбрать несколько ингредиентов</string>
+    <string name="topping_pepperoni">Пепперони</string>
+    <string name="topping_cheese">Сыр</string>
+    <string name="topping_mushrooms">Грибы</string>
+    <string name="topping_olives">Оливки</string>
+    <string name="topping_bacon">Бекон</string>
+    <string name="topping_onion">Лук</string>
+    <string name="sauce_section_title">Выберите соус</string>
+    <string name="sauce_tomato">Томатный</string>
+    <string name="sauce_cheese">Сырный</string>
+    <string name="sauce_barbecue">Барбекю</string>
+    <string name="topping_empty_error">Выберите хотя бы один ингредиент</string>
+    <string name="button_build_order">Собрать заказ</string>
+
+    <!-- Итоговый экран. -->
+    <string name="summary_title">Ваш заказ</string>
+    <string name="summary_config_title">Конфигурация заказа</string>
+    <string name="summary_size_label">Размер</string>
+    <string name="summary_dough_label">Тесто</string>
+    <string name="summary_toppings_label">Начинка</string>
+    <string name="summary_sauce_label">Соус</string>
+    <string name="summary_total_label">Итого</string>
+    <string name="price_format">%1$d ₽</string>
+    <string name="summary_note">Стоимость рассчитана по базовой цене с надбавками за размер и топпинги.</string>
+    <string name="custom_pizza_title">Своя пицца</string>
+    <string name="button_confirm_order">Перейти к оплате</string>
+    <string name="button_change_order">Изменить</string>
+
+    <!-- Главный экран: конструктор или готовые пиццы. -->
+    <string name="home_brand">Pizza</string>
+    <string name="home_cart_description">Открыть корзину</string>
+    <string name="home_add_to_cart">Добавить в корзину</string>
+    <string name="home_constructor_title">Своя пицца</string>
+    <string name="home_constructor_description">Размер, тесто, начинка и соус. Цена считается автоматически.</string>
+    <string name="home_constructor_button">Собрать</string>
+    <string name="home_menu_title">Готовые пиццы</string>
+    <string name="home_menu_subtitle">30 см · состав и цена на карточке</string>
+    <string name="home_popular">Хит</string>
+    <string name="home_cart_button">Корзина</string>
+    <string name="toast_added_to_cart">Пицца добавлена в корзину</string>
+
+    <!-- Готовые пиццы. -->
+    <string name="pizza_margherita_name">Маргарита</string>
+    <string name="pizza_margherita_description">Томатный соус, моцарелла, свежий базилик</string>
+    <string name="pizza_pepperoni_name">Пепперони</string>
+    <string name="pizza_pepperoni_description">Пепперони, моцарелла, томатный соус</string>
+    <string name="pizza_cheese_name">Четыре сыра</string>
+    <string name="pizza_cheese_description">Моцарелла, чеддер, пармезан, дорблю</string>
+    <string name="pizza_bbq_name">Барбекю</string>
+    <string name="pizza_bbq_description">Курица, бекон, красный лук, соус барбекю</string>
+    <string name="pizza_ready_details">Готовая пицца · 30 см</string>
+
+    <!-- Корзина. -->
+    <string name="cart_title">Корзина</string>
+    <string name="cart_empty_title">Корзина пока пуста</string>
+    <string name="cart_empty_subtitle">Добавьте готовую пиццу или соберите свою в конструкторе</string>
+    <string name="cart_empty_button">Перейти в меню</string>
+    <string name="cart_summary_title">Сумма заказа</string>
+    <string name="cart_checkout_button">Оформить заказ</string>
+    <string name="cart_quantity_minus">Уменьшить количество</string>
+    <string name="cart_quantity_plus">Увеличить количество</string>
+    <string name="cart_remove_description">Удалить из корзины</string>
+
+    <!-- Оформление заказа и оплата. -->
+    <string name="checkout_title">Оформление заказа</string>
+    <string name="checkout_order_title">Ваш заказ</string>
+    <string name="checkout_subtotal">Сумма заказа</string>
+    <string name="checkout_delivery_row">Доставка</string>
+    <string name="checkout_total">Итого к оплате</string>
+    <string name="checkout_delivery_title">Способ получения</string>
+    <string name="delivery_courier">Курьер</string>
+    <string name="delivery_courier_description">Доставим по адресу за 30–40 минут</string>
+    <string name="delivery_pickup">Самовывоз</string>
+    <string name="delivery_pickup_description">Заберёте сами через 15–20 минут</string>
+    <string name="delivery_free">Бесплатно</string>
+    <string name="checkout_address_title">Адрес доставки</string>
+    <string name="checkout_address_hint">Улица, дом, квартира</string>
+    <string name="checkout_address_error">Укажите адрес доставки</string>
+    <string name="checkout_pickup_address">Заберите заказ по адресу: ул. Пиццевая, 12</string>
+    <string name="checkout_payment_title">Способ оплаты</string>
+    <string name="payment_card">Картой онлайн</string>
+    <string name="payment_cash">Наличными при получении</string>
+    <string name="checkout_pay_button">Оплатить %1$d ₽</string>
+    <string name="checkout_quantity_format">× %1$d</string>
+    <string name="checkout_note">Нажимая «Оплатить», вы подтверждаете заказ. Это учебный проект — реальная оплата не проводится.</string>
+    <string name="checkout_empty_cart">Корзина пуста — добавьте пиццу</string>
+    <string name="toast_payment_success">Оплата прошла успешно</string>
+
+    <!-- Экран приготовления. -->
+    <string name="cooking_title">Ваша пицца начала готовиться!</string>
+    <string name="cooking_subtitle">Заказ принят и передан на кухню.</string>
+    <string name="cooking_order_number">Заказ №%1$d</string>
+    <string name="cooking_status_title">Статус заказа</string>
+    <string name="cooking_step_accepted">Заказ принят</string>
+    <string name="cooking_step_accepted_description">Мы получили ваш заказ</string>
+    <string name="cooking_step_dough">Тесто раскатано</string>
+    <string name="cooking_step_dough_description">Повар собирает начинку</string>
+    <string name="cooking_step_oven">Пицца в печи</string>
+    <string name="cooking_step_oven_description">Готовится 10–15 минут</string>
+    <string name="cooking_step_ready">Готово к выдаче</string>
+    <string name="cooking_step_ready_description">Упакуем и подготовим к выдаче</string>
+    <string name="cooking_info_total">Сумма заказа</string>
+    <string name="cooking_info_delivery">Получение</string>
+    <string name="cooking_info_eta">Ожидайте</string>
+    <string name="cooking_delivery_details_format">%1$s · %2$s</string>
+    <string name="cooking_eta_courier">30–40 минут</string>
+    <string name="cooking_eta_pickup">15–20 минут</string>
+    <string name="cooking_home_button">На главную</string>
+
+    <!-- Экран автора. -->
+    <string name="author_screen_title">Об авторе</string>
+    <string name="author_avatar_description">Фотография автора проекта</string>
+    <string name="author_text">Индивидуальный проект на тему «Конструктор заказа пиццы» по дисциплине «МДК.01.03. Разработка мобильных приложений».\n\nПроект подготовил студент Томилин Дмитрий Юрьевич группы 404-ИС-23.\nРуководитель проекта Кусков Федор Витальевич.</string>
+    <string name="button_back">Назад</string>
+
+    <plurals name="cart_items_count">
+        <item quantity="one">%d товар</item>
+        <item quantity="few">%d товара</item>
+        <item quantity="many">%d товаров</item>
+        <item quantity="other">%d товара</item>
+    </plurals>
+</resources>

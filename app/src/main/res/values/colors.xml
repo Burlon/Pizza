@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Простая палитра: один акцентный цвет, серый текст и светлые рамки. -->
+    <color name="pizza_red">#E30613</color>
+    <color name="pizza_red_dark">#B0000F</color>
+    <color name="pizza_red_light">#FDECED</color>
+    <color name="pizza_white">#FFFFFF</color>
+    <color name="pizza_black">#212121</color>
+    <color name="pizza_gray">#616161</color>
+    <color name="pizza_cream">#FFFFFF</color>
+    <color name="pizza_beige">#EEEEEE</color>
+    <color name="pizza_beige_dark">#E0E0E0</color>
+    <color name="pizza_brown">#4E342E</color>
+
+    <!-- Дополнительные цвета для статусов и служебных блоков. -->
+    <color name="pizza_green">#2E7D32</color>
+    <color name="pizza_green_light">#E8F5E9</color>
+    <color name="pizza_gray_light">#F5F5F5</color>
+    <color name="pizza_dark_surface">#263238</color>
+</resources>

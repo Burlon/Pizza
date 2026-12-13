@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Базовая тема приложения: без ActionBar, со своим статус-баром. -->
+    <style name="Theme.PizzaBuilder" parent="Theme.AppCompat.Light.NoActionBar">
+        <item name="colorPrimary">@color/pizza_red</item>
+        <item name="colorPrimaryDark">@color/pizza_red_dark</item>
+        <item name="colorAccent">@color/pizza_red</item>
+        <item name="android:windowBackground">@color/pizza_cream</item>
+        <item name="android:statusBarColor">@color/pizza_red</item>
+        <item name="android:navigationBarColor">@color/pizza_cream</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:windowLightNavigationBar" tools:targetApi="o_mr1">true</item>
+    </style>
+</resources>

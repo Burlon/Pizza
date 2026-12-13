@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Компактная строка состава заказа на экране оплаты. -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:gravity="center_vertical"
+    android:orientation="horizontal"
+    android:paddingTop="@dimen/space_small"
+    android:paddingBottom="@dimen/space_small">
+
+    <TextView
+        android:id="@+id/text_name"
+        style="@style/SummaryLabelTextStyle"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:ellipsize="end"
+        android:maxLines="1"
+        android:textColor="@color/pizza_black" />
+
+    <TextView
+        android:id="@+id/text_quantity"
+        style="@style/SmallTextStyle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="@dimen/space_small" />
+
+    <TextView
+        android:id="@+id/text_price"
+        style="@style/SummaryValueTextStyle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="@dimen/space_medium"
+        android:minWidth="80dp" />
+
+</LinearLayout>

@@ -1,0 +1,112 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Заголовок экрана. -->
+    <style name="TitleTextStyle" parent="TextAppearance.AppCompat.Large">
+        <item name="android:textSize">@dimen/text_title</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@color/pizza_black</item>
+        <item name="android:lineSpacingExtra">2dp</item>
+    </style>
+
+    <!-- Поясняющий текст под заголовком. -->
+    <style name="SubtitleTextStyle" parent="TextAppearance.AppCompat.Body1">
+        <item name="android:textSize">@dimen/text_subtitle</item>
+        <item name="android:textColor">@color/pizza_gray</item>
+        <item name="android:lineSpacingExtra">2dp</item>
+    </style>
+
+    <!-- Название внутри карточки. -->
+    <style name="CardTitleTextStyle" parent="TextAppearance.AppCompat.Medium">
+        <item name="android:textSize">@dimen/text_card_title</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@color/pizza_black</item>
+    </style>
+
+    <!-- Подпись внутри карточки. -->
+    <style name="CardSubtitleTextStyle" parent="TextAppearance.AppCompat.Small">
+        <item name="android:textSize">@dimen/text_card_subtitle</item>
+        <item name="android:textColor">@color/pizza_gray</item>
+    </style>
+
+    <!-- Основная кнопка действия. -->
+    <style name="PrimaryButtonStyle" parent="Widget.AppCompat.Button">
+        <item name="android:layout_height">@dimen/button_height</item>
+        <item name="android:background">@drawable/bg_button_rounded</item>
+        <item name="android:textColor">@color/pizza_white</item>
+        <item name="android:textSize">@dimen/text_button</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="android:gravity">center</item>
+        <item name="android:paddingStart">@dimen/space_large</item>
+        <item name="android:paddingEnd">@dimen/space_large</item>
+        <item name="android:stateListAnimator">@null</item>
+    </style>
+
+    <!-- Второстепенная кнопка (контурная). -->
+    <style name="SecondaryButtonStyle" parent="PrimaryButtonStyle">
+        <item name="android:background">@drawable/bg_button_outline</item>
+        <item name="android:textColor">@color/pizza_red</item>
+    </style>
+
+    <!-- Итоговая цена. -->
+    <style name="PriceTextStyle" parent="TextAppearance.AppCompat.Large">
+        <item name="android:textSize">@dimen/text_price</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@color/pizza_red</item>
+    </style>
+
+    <!-- Подпись «Итого» рядом с ценой. -->
+    <style name="TotalLabelTextStyle" parent="TextAppearance.AppCompat.Medium">
+        <item name="android:textSize">@dimen/text_card_title</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@color/pizza_black</item>
+    </style>
+
+    <!-- Абзац текста на экране автора. -->
+    <style name="AuthorTextStyle" parent="TextAppearance.AppCompat.Body1">
+        <item name="android:textSize">@dimen/text_author</item>
+        <item name="android:textColor">@color/pizza_black</item>
+        <item name="android:lineSpacingExtra">6dp</item>
+    </style>
+
+    <!-- Подпись строки «параметр — значение» на итоговом экране. -->
+    <style name="SummaryLabelTextStyle" parent="TextAppearance.AppCompat.Body1">
+        <item name="android:textSize">@dimen/text_body</item>
+        <item name="android:textColor">@color/pizza_gray</item>
+    </style>
+
+    <!-- Значение строки на итоговом экране. -->
+    <style name="SummaryValueTextStyle" parent="TextAppearance.AppCompat.Body1">
+        <item name="android:textSize">@dimen/text_body</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@color/pizza_black</item>
+        <item name="android:gravity">end</item>
+    </style>
+
+    <!-- Заголовок раздела на главном экране и в корзине. -->
+    <style name="SectionTitleTextStyle" parent="TextAppearance.AppCompat.Large">
+        <item name="android:textSize">@dimen/text_section</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@color/pizza_black</item>
+    </style>
+
+    <!-- Мелкая подпись: состав пиццы, счётчик, сноска. -->
+    <style name="SmallTextStyle" parent="TextAppearance.AppCompat.Small">
+        <item name="android:textSize">@dimen/text_small</item>
+        <item name="android:textColor">@color/pizza_gray</item>
+    </style>
+
+    <!-- Название варианта в карточке выбора. -->
+    <style name="ChoiceTitleTextStyle" parent="TextAppearance.AppCompat.Medium">
+        <item name="android:textSize">@dimen/text_card_title</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@color/pizza_black</item>
+    </style>
+
+    <!-- Пояснение под названием варианта. -->
+    <style name="ChoiceDescriptionTextStyle" parent="TextAppearance.AppCompat.Small">
+        <item name="android:textSize">@dimen/text_card_subtitle</item>
+        <item name="android:textColor">@color/pizza_gray</item>
+        <item name="android:lineSpacingExtra">2dp</item>
+    </style>
+</resources>
